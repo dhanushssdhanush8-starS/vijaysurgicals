@@ -1,0 +1,1077 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VIJAY SURGICALS | Quality Surgical &amp; Medical Equipment</title>
+  <meta name="description" content="VIJAY SURGICALS supplies surgical instruments, diagnostic equipment, patient care products and hospital essentials to hospitals, clinics and individuals across South India.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #1677b8;
+      --primary-dark: #123b64;
+      --primary-soft: #e9f5fc;
+      --text: #1f2937;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --surface: #f8fafc;
+      --white: #ffffff;
+      --error: #ba1a1a;
+      --success: #15803d;
+      --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+      --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --container: 1240px;
+      --header-h: 72px;
+      --font-head: 'Manrope', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 16px); }
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    img, svg { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font: inherit; }
+    h1, h2, h3, h4 { font-family: var(--font-head); color: var(--primary-dark); margin: 0; }
+    p { margin: 0; }
+
+    .ic {
+      width: 20px; height: 20px; flex-shrink: 0;
+      fill: none; stroke: currentColor; stroke-width: 2;
+      stroke-linecap: round; stroke-linejoin: round;
+    }
+    .container { max-width: var(--container); margin: 0 auto; padding: 0 24px; }
+    .section { padding: 80px 20px; }
+    .section--tinted { background: var(--surface); }
+    .section--soft { background: var(--primary-soft); }
+    .eyebrow {
+      display: inline-block;
+      font-family: var(--font-body);
+      font-size: 12px; font-weight: 600;
+      letter-spacing: 0.6px; text-transform: uppercase;
+      color: var(--primary);
+    }
+    .section-title {
+      font-size: 36px; font-weight: 700; letter-spacing: -0.5px; line-height: 1.22;
+    }
+    .section-lead {
+      font-size: 16px; color: var(--muted); line-height: 1.625;
+    }
+    .center { text-align: center; }
+    .section-head { max-width: 672px; margin: 0 auto 48px; display: flex; flex-direction: column; gap: 12px; align-items: center; text-align: center; }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 14px 24px; border-radius: var(--radius-sm);
+      font-weight: 600; font-size: 15px; line-height: 20px;
+      border: 1px solid transparent; cursor: pointer;
+      transition: background-color .2s ease, color .2s ease, box-shadow .2s ease, transform .2s ease;
+      white-space: nowrap;
+    }
+    .btn:focus-visible, .nav-link:focus-visible, .faq-q:focus-visible, .nav-toggle:focus-visible {
+      outline: 3px solid rgba(22, 119, 184, 0.35); outline-offset: 2px;
+    }
+    .btn-primary { background: var(--primary); color: var(--white); box-shadow: var(--shadow-sm); }
+    .btn-primary:hover { background: #0f67a0; transform: translateY(-1px); box-shadow: var(--shadow-md); }
+    .btn-outline { background: var(--white); color: var(--primary-dark); border-color: var(--primary-dark); }
+    .btn-outline:hover { background: var(--primary-dark); color: var(--white); }
+    .btn-block { width: 100%; }
+    .btn:disabled { opacity: .7; cursor: not-allowed; transform: none; }
+
+    /* Header */
+    .site-header {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: saturate(160%) blur(8px);
+      border-bottom: 1px solid transparent;
+      transition: border-color .2s ease, box-shadow .2s ease;
+    }
+    .site-header.is-scrolled { border-bottom-color: var(--border); box-shadow: var(--shadow-sm); }
+    .nav-wrap {
+      height: var(--header-h);
+      display: flex; align-items: center; justify-content: space-between; gap: 24px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-family: var(--font-head); font-weight: 800; color: var(--primary-dark); letter-spacing: 0.5px; }
+    .brand-mark {
+      width: 40px; height: 40px; border-radius: 10px;
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+      display: grid; place-items: center; color: #fff;
+    }
+    .brand-text { font-size: 18px; }
+    .brand-text small { display: block; font-family: var(--font-body); font-size: 10px; font-weight: 600; letter-spacing: 2px; color: var(--muted); }
+    .nav-links { display: flex; align-items: center; gap: 28px; }
+    .nav-link { font-size: 15px; font-weight: 500; color: var(--text); padding: 6px 2px; position: relative; }
+    .nav-link::after {
+      content: ""; position: absolute; left: 0; right: 0; bottom: -2px; height: 2px;
+      background: var(--primary); transform: scaleX(0); transform-origin: left; transition: transform .2s ease;
+    }
+    .nav-link:hover { color: var(--primary); }
+    .nav-link:hover::after { transform: scaleX(1); }
+    .nav-cta { padding: 10px 18px; font-size: 14px; }
+    .nav-toggle {
+      display: none; background: none; border: 1px solid var(--border); border-radius: var(--radius-sm);
+      width: 44px; height: 44px; align-items: center; justify-content: center; cursor: pointer; color: var(--primary-dark);
+    }
+    .mobile-menu {
+      display: none; border-top: 1px solid var(--border); background: var(--white);
+    }
+    .mobile-menu.is-open { display: block; }
+    .mobile-menu a { display: block; padding: 14px 24px; font-weight: 500; border-bottom: 1px solid var(--border); }
+    .mobile-menu a:last-child { border-bottom: 0; }
+
+    /* Hero */
+    .hero { position: relative; overflow: hidden; background: var(--white); padding: 80px 20px; }
+    .hero::before {
+      content: ""; position: absolute; top: 0; right: 0; bottom: 0; width: 40%;
+      background: rgba(233, 245, 252, 0.6); pointer-events: none;
+    }
+    .hero-grid {
+      position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center;
+      max-width: var(--container); margin: 0 auto; padding: 0 24px;
+    }
+    .hero-copy { display: flex; flex-direction: column; gap: 24px; align-items: flex-start; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--primary-soft); color: var(--primary-dark);
+      padding: 6px 14px; border-radius: 999px;
+      font-size: 12px; font-weight: 600; letter-spacing: 0.6px; text-transform: uppercase;
+    }
+    .pill .ic { width: 18px; height: 18px; color: var(--primary); }
+    .hero h1 { font-size: 48px; font-weight: 800; letter-spacing: -0.75px; line-height: 1.2; max-width: 620px; }
+    .hero h1 .accent { color: var(--primary); }
+    .hero-sub { font-size: 18px; color: var(--muted); line-height: 1.6; max-width: 620px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; padding-top: 4px; }
+    .trust-row {
+      display: grid; grid-template-columns: repeat(3, auto); gap: 14px 28px;
+      border-top: 1px solid var(--border); padding-top: 24px; width: 100%;
+    }
+    .trust-item { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; color: var(--primary-dark); letter-spacing: .25px; }
+    .trust-item .ic { width: 20px; height: 20px; color: var(--primary); }
+
+    .hero-media {
+      position: relative; background: var(--primary-soft); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 13px; box-shadow: var(--shadow-md);
+    }
+    .media-frame {
+      aspect-ratio: 4 / 3; border-radius: var(--radius-md); overflow: hidden; position: relative;
+      background: linear-gradient(145deg, #ffffff 0%, #dcefFA 100%);
+      display: grid; place-items: center;
+    }
+    .media-frame img { width: 100%; height: 100%; object-fit: cover; }
+    .media-art { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; padding: 24px; width: 100%; }
+    .media-tile {
+      aspect-ratio: 1; background: var(--white); border: 1px solid var(--border); border-radius: 14px;
+      display: grid; place-items: center; color: var(--primary); box-shadow: var(--shadow-sm);
+    }
+    .media-tile .ic { width: 38px; height: 38px; stroke-width: 1.6; }
+    .media-tile.wide { grid-column: span 2; aspect-ratio: auto; height: 100%; min-height: 0; }
+
+    /* Stats */
+    .stats-section { background: var(--primary-soft); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 80px 20px; }
+    .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 48px; }
+    .stat-card {
+      background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-md);
+      padding: 25px; display: flex; flex-direction: column; gap: 12px; box-shadow: var(--shadow-sm);
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+    .stat-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+    .stat-icon {
+      width: 40px; height: 40px; border-radius: 8px; background: var(--primary-soft);
+      display: grid; place-items: center; color: var(--primary);
+    }
+    .stat-number { font-family: var(--font-head); font-size: 36px; font-weight: 700; letter-spacing: -0.5px; color: var(--primary-dark); line-height: 1.2; }
+    .stat-label { font-family: var(--font-head); font-size: 15px; font-weight: 600; color: var(--primary-dark); }
+    .stat-desc { font-size: 14px; color: var(--muted); line-height: 1.55; }
+
+    /* Enquiry */
+    .enquiry-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start;
+      max-width: var(--container); margin: 0 auto; padding: 0 24px;
+    }
+    .enquiry-copy { display: flex; flex-direction: column; gap: 24px; padding-top: 8px; }
+    .enquiry-copy .section-title { font-size: 36px; }
+    .check-list { list-style: none; padding: 0; margin: 8px 0 0; display: flex; flex-direction: column; gap: 16px; }
+    .check-list li { display: flex; align-items: center; gap: 14px; font-family: var(--font-head); font-weight: 600; font-size: 18px; color: var(--primary-dark); }
+    .check-list .badge {
+      width: 40px; height: 40px; border-radius: 8px; background: var(--primary-soft);
+      display: grid; place-items: center; color: var(--primary); flex-shrink: 0;
+    }
+    .form-card {
+      background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-md);
+      padding: 33px; box-shadow: var(--shadow-md);
+    }
+    .form-card h3 { font-size: 22px; font-weight: 700; margin-bottom: 4px; }
+    .form-card .form-sub { font-size: 14px; color: var(--muted); margin-bottom: 24px; }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .field { display: flex; flex-direction: column; gap: 6px; }
+    .field.full { grid-column: 1 / -1; }
+    .field label { font-size: 13px; font-weight: 600; color: var(--primary-dark); letter-spacing: .25px; }
+    .field label .req { color: var(--error); }
+    .field input {
+      width: 100%; padding: 13px 15px; border: 1px solid var(--border); border-radius: var(--radius-sm);
+      background: var(--white); color: var(--text); font-size: 14px; transition: border-color .2s ease, box-shadow .2s ease;
+    }
+    .field input::placeholder { color: var(--muted); opacity: 1; }
+    .field input:focus { outline: none; border-color: var(--primary); box-shadow: 0 0 0 3px rgba(22, 119, 184, 0.15); }
+    .field input.is-invalid { border-color: var(--error); }
+    .field-error { font-size: 12px; color: var(--error); min-height: 0; display: none; }
+    .field-error.show { display: block; }
+    .form-actions { grid-column: 1 / -1; display: flex; flex-direction: column; gap: 12px; padding-top: 8px; }
+    .form-note { font-size: 14px; color: var(--muted); text-align: center; }
+    .form-status {
+      grid-column: 1 / -1; display: none; padding: 14px 16px; border-radius: var(--radius-sm); font-size: 14px; font-weight: 500;
+    }
+    .form-status.show { display: block; }
+    .form-status.success { background: #ecfdf3; color: var(--success); border: 1px solid #bbf7d0; }
+    .form-status.error { background: #fef2f2; color: var(--error); border: 1px solid #fecaca; }
+    .spinner {
+      width: 16px; height: 16px; border: 2px solid rgba(255,255,255,.4); border-top-color: #fff;
+      border-radius: 50%; animation: spin .7s linear infinite; display: none;
+    }
+    .btn.is-loading .spinner { display: inline-block; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    /* Products */
+    .product-head { max-width: 672px; margin: 0 auto 48px; display: flex; flex-direction: column; gap: 12px; align-items: center; text-align: center; }
+    .product-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+    .product-card {
+      background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm); overflow: hidden; display: flex; flex-direction: column;
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+    .product-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+    .product-media {
+      aspect-ratio: 4 / 3; background: var(--surface); border-bottom: 1px solid var(--border);
+      display: grid; place-items: center; overflow: hidden;
+    }
+    .product-media img { width: 100%; height: 100%; object-fit: cover; }
+    .product-media .tiles { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; padding: 20px; width: 100%; }
+    .product-media .tile {
+      background: var(--white); border: 1px solid var(--border); border-radius: 12px; aspect-ratio: 1.3;
+      display: grid; place-items: center; color: var(--primary);
+    }
+    .product-media .tile .ic { width: 32px; height: 32px; stroke-width: 1.6; }
+    .product-body { padding: 24px; display: flex; flex-direction: column; gap: 16px; flex: 1; }
+    .product-title { font-family: var(--font-head); font-size: 20px; font-weight: 600; color: var(--primary-dark); line-height: 1.4; }
+    .product-desc { font-size: 14px; color: var(--muted); line-height: 1.6; }
+    .product-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; }
+    .product-list li { display: flex; align-items: center; gap: 8px; font-size: 14px; color: var(--text); }
+    .product-list .ic { width: 18px; height: 18px; color: var(--primary); }
+    .product-footer { padding: 8px 24px 24px; margin-top: auto; }
+    .product-footer .btn { width: 100%; padding: 12px 20px; font-size: 15px; }
+
+    .extra-strip {
+      margin-top: 32px; background: var(--primary-soft); border: 1px solid var(--border); border-radius: var(--radius-md);
+      padding: 33px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+    }
+    .extra-item { display: flex; gap: 16px; align-items: flex-start; }
+    .extra-icon {
+      width: 44px; height: 44px; border-radius: 8px; background: var(--white); border: 1px solid var(--border);
+      display: grid; place-items: center; color: var(--primary); flex-shrink: 0;
+    }
+    .extra-item h3 { font-size: 18px; font-weight: 600; margin-bottom: 4px; }
+    .extra-item p { font-size: 14px; color: var(--text); line-height: 1.55; }
+
+    /* Why choose us */
+    .why-grid {
+      display: grid; grid-template-columns: 5fr 7fr; gap: 48px; align-items: center;
+      max-width: var(--container); margin: 0 auto; padding: 0 24px;
+    }
+    .why-media {
+      background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-md);
+      padding: 9px; box-shadow: var(--shadow-sm);
+    }
+    .why-media .media-frame { border-radius: 8px; aspect-ratio: 4 / 3; }
+    .why-content { display: flex; flex-direction: column; gap: 24px; }
+    .why-content .section-title { font-size: 36px; }
+    .benefits { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .benefit { display: flex; gap: 14px; align-items: flex-start; }
+    .benefit-icon {
+      width: 36px; height: 36px; border-radius: 8px; background: var(--primary-soft);
+      display: grid; place-items: center; color: var(--primary); flex-shrink: 0;
+    }
+    .benefit h3 { font-size: 15px; font-weight: 600; margin-bottom: 4px; }
+    .benefit p { font-size: 14px; color: var(--muted); line-height: 1.6; }
+
+    /* Reviews */
+    .reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; max-width: var(--container); margin: 0 auto; padding: 0 24px; }
+    .review-card {
+      background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-md);
+      padding: 25px; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 20px;
+    }
+    .review-quote { font-family: Georgia, 'Times New Roman', serif; font-size: 48px; line-height: .6; color: var(--primary); height: 22px; }
+    .review-text { font-size: 16px; color: var(--text); line-height: 1.625; flex: 1; }
+    .review-author {
+      border-top: 1px solid var(--border); padding-top: 17px;
+      font-family: var(--font-head); font-size: 18px; font-weight: 600; color: var(--primary-dark);
+    }
+
+    /* FAQ */
+    .faq-wrap { max-width: 900px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 40px; }
+    .faq-list { display: flex; flex-direction: column; gap: 12px; }
+    .faq-item { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-sm); overflow: hidden; transition: box-shadow .2s ease, border-color .2s ease; }
+    .faq-item.is-open { border-color: #bfdcef; box-shadow: var(--shadow-sm); }
+    .faq-q {
+      width: 100%; background: none; border: 0; cursor: pointer; text-align: left;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      padding: 16px 24px; font-family: var(--font-head); font-size: 18px; font-weight: 600; color: var(--primary-dark);
+    }
+    .faq-q .chev { color: var(--primary); transition: transform .25s ease; }
+    .faq-item.is-open .faq-q .chev { transform: rotate(180deg); }
+    .faq-a { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .3s ease; }
+    .faq-item.is-open .faq-a { grid-template-rows: 1fr; }
+    .faq-a-inner { overflow: hidden; }
+    .faq-a p { padding: 0 24px 20px; font-size: 16px; color: var(--muted); line-height: 1.625; }
+
+    /* Footer */
+    .site-footer { background: var(--primary-dark); color: #cfe3f2; padding: 64px 20px 28px; }
+    .footer-grid {
+      max-width: var(--container); margin: 0 auto; padding: 0 24px;
+      display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 40px;
+    }
+    .site-footer h4 { color: #fff; font-size: 16px; margin-bottom: 16px; }
+    .site-footer p, .site-footer li, .site-footer a { font-size: 14px; color: #b9d3e6; line-height: 1.7; }
+    .site-footer ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+    .site-footer a:hover { color: #fff; }
+    .footer-brand .brand { color: #fff; margin-bottom: 16px; }
+    .footer-brand .brand-mark { background: rgba(255,255,255,.12); }
+    .footer-bottom {
+      max-width: var(--container); margin: 48px auto 0; padding: 24px 24px 0;
+      border-top: 1px solid rgba(255,255,255,.12);
+      display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 13px; color: #9fbfd8;
+    }
+
+    /* Reveal animation */
+    .reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; }
+    .reveal.is-visible { opacity: 1; transform: none; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition: none !important; animation: none !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+
+    /* Responsive */
+    @media (max-width: 1100px) {
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+      .product-grid { grid-template-columns: repeat(2, 1fr); }
+      .reviews-grid { grid-template-columns: 1fr; max-width: 640px; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .nav-links { gap: 20px; }
+    }
+
+    @media (max-width: 960px) {
+      .nav-links, .nav-cta { display: none; }
+      .nav-toggle { display: inline-flex; }
+      .hero-grid, .enquiry-grid, .why-grid { grid-template-columns: 1fr; gap: 40px; }
+      .hero::before { display: none; }
+      .hero h1 { font-size: 40px; }
+      .hero-media { order: -1; }
+      .extra-strip { grid-template-columns: 1fr; }
+      .section-title, .why-content .section-title, .enquiry-copy .section-title { font-size: 30px; }
+      .product-grid { grid-template-columns: 1fr; max-width: 520px; margin: 0 auto; }
+    }
+
+    @media (max-width: 640px) {
+      .section, .hero, .stats-section { padding: 56px 16px; }
+      .container, .hero-grid, .enquiry-grid, .why-grid, .reviews-grid, .faq-wrap { padding-left: 16px; padding-right: 16px; }
+      .hero h1 { font-size: 32px; }
+      .hero-sub { font-size: 16px; }
+      .section-title, .why-content .section-title, .enquiry-copy .section-title { font-size: 26px; }
+      .trust-row { grid-template-columns: 1fr; }
+      .cta-row .btn { width: 100%; }
+      .stats-grid { grid-template-columns: 1fr; }
+      .stat-number { font-size: 30px; }
+      .form-card { padding: 22px; }
+      .form-grid { grid-template-columns: 1fr; }
+      .benefits { grid-template-columns: 1fr; }
+      .faq-q { font-size: 16px; padding: 14px 16px; }
+      .faq-a p { padding: 0 16px 16px; font-size: 15px; }
+      .footer-grid { grid-template-columns: 1fr; gap: 28px; }
+      .brand-text small { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Icon sprite (inline SVG, no external requests) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+    <symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.12 15.88M14.47 14.48 20 20M8.12 8.12 12 12"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></symbol>
+    <symbol id="i-package" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="m3.3 7 8.7 5 8.7-5M12 22V12"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M1 3h15v13H1zM16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-headset" viewBox="0 0 24 24"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7zM2 17l10 5 10-5M2 12l10 5 10-5"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  </svg>
+
+  <!-- ============ HEADER / NAVIGATION ============ -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrap">
+      <a href="#top" class="brand" aria-label="VIJAY SURGICALS home">
+        <span class="brand-mark"><svg class="ic" aria-hidden="true"><use href="#i-scissors"/></svg></span>
+        <span class="brand-text">VIJAY SURGICALS<small>MEDICAL &amp; SURGICAL SUPPLY</small></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a class="nav-link" href="#products">Products</a>
+        <a class="nav-link" href="#why-us">Why Us</a>
+        <a class="nav-link" href="#reviews">Reviews</a>
+        <a class="nav-link" href="#faq">FAQ</a>
+      </nav>
+      <a class="btn btn-primary nav-cta" href="#enquiry">Get a Quote</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <svg class="ic" id="navIcon" aria-hidden="true"><use href="#i-menu"/></svg>
+      </button>
+    </div>
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
+      <a href="#products">Products</a>
+      <a href="#why-us">Why Us</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+      <a href="#enquiry">Get a Quote</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ 2. HERO ============ -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <span class="pill"><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg>Your trusted healthcare supply partner</span>
+          <h1 id="heroTitle">Your Trusted Partner for Quality <span class="accent">Surgical</span> &amp; Medical Equipment</h1>
+          <p class="hero-sub">Delivering reliable surgical instruments, advanced medical equipment, and essential patient care products to hospitals, clinics, healthcare professionals, and individuals across South India.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#products">Explore Our Products</a>
+            <a class="btn btn-outline" href="#enquiry">Get a Free Quote</a>
+          </div>
+          <div class="trust-row">
+            <div class="trust-item"><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg>1,400+ Clinical Products</div>
+            <div class="trust-item"><svg class="ic" aria-hidden="true"><use href="#i-building"/></svg>320+ Hospitals &amp; Clinics</div>
+            <div class="trust-item"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg>24-Hour Dispatch</div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <!-- Replace the .media-frame content with <img src="your-photo.jpg" alt="Stainless steel surgical instruments, digital blood pressure monitor, pulse oximeter and clinical supplies"> when you have the photograph. -->
+          <div class="media-frame" role="img" aria-label="Surgical instruments, patient monitoring devices and clinical supplies">
+            <div class="media-art">
+              <div class="media-tile"><svg class="ic" aria-hidden="true"><use href="#i-scissors"/></svg></div>
+              <div class="media-tile"><svg class="ic" aria-hidden="true"><use href="#i-activity"/></svg></div>
+              <div class="media-tile"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></div>
+              <div class="media-tile wide"><svg class="ic" aria-hidden="true"><use href="#i-package"/></svg></div>
+              <div class="media-tile"><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. ACHIEVEMENT / STATISTICS ============ -->
+    <section class="stats-section" aria-labelledby="statsTitle">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title" id="statsTitle">Trusted by Healthcare Professionals Across South India</h2>
+          <p class="section-lead">Building lasting healthcare partnerships through quality products, dependable service, and efficient supply solutions.</p>
+        </div>
+        <div class="stats-grid">
+          <article class="stat-card reveal">
+            <div class="stat-icon"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></div>
+            <div class="stat-number">1,400+</div>
+            <h3 class="stat-label">Verified Clinical SKUs</h3>
+            <p class="stat-desc">Extensive medical and surgical product selection.</p>
+          </article>
+          <article class="stat-card reveal">
+            <div class="stat-icon"><svg class="ic" aria-hidden="true"><use href="#i-building"/></svg></div>
+            <div class="stat-number">320+</div>
+            <h3 class="stat-label">Hospitals &amp; Clinics Supplied</h3>
+            <p class="stat-desc">Supporting healthcare institutions and professionals.</p>
+          </article>
+          <article class="stat-card reveal">
+            <div class="stat-icon"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg></div>
+            <div class="stat-number">24 Hours</div>
+            <h3 class="stat-label">Dispatch Turnaround</h3>
+            <p class="stat-desc">Efficient order processing and dispatch commitment.</p>
+          </article>
+          <article class="stat-card reveal">
+            <div class="stat-icon"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg></div>
+            <div class="stat-number">2</div>
+            <h3 class="stat-label">Strategic Logistics Hubs</h3>
+            <p class="stat-desc">Chennai and Bangalore.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4. LEAD GENERATION / ENQUIRY FORM ============ -->
+    <section class="section" id="enquiry" aria-labelledby="enquiryTitle">
+      <div class="enquiry-grid">
+        <div class="enquiry-copy reveal">
+          <span class="eyebrow">Let's connect</span>
+          <h2 class="section-title" id="enquiryTitle">Looking for Reliable Surgical &amp; Medical Supplies?</h2>
+          <p class="section-lead">Whether you need individual medical products or bulk institutional supplies, Vijay Surgicals is here to help. Share your requirements and our team will assist you in finding suitable healthcare solutions.</p>
+          <ul class="check-list">
+            <li><span class="badge"><svg class="ic" aria-hidden="true"><use href="#i-package"/></svg></span>Wide Range of Medical Products</li>
+            <li><span class="badge"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg></span>B2B &amp; B2C Supply Solutions</li>
+            <li><span class="badge"><svg class="ic" aria-hidden="true"><use href="#i-headset"/></svg></span>Dedicated Customer Support</li>
+          </ul>
+        </div>
+
+        <div class="form-card reveal">
+          <h3>Request a Quick Quote</h3>
+          <p class="form-sub">Tell us what you need. Our team will get in touch with you.</p>
+
+          <form id="enquiryForm" novalidate>
+            <div class="form-grid">
+              <div class="field full">
+                <label for="name">Full Name <span class="req">*</span></label>
+                <input type="text" id="name" name="name" placeholder="Enter your full name" autocomplete="name" required>
+                <span class="field-error" id="nameError">Please enter your full name.</span>
+              </div>
+              <div class="field">
+                <label for="phone">Phone Number <span class="req">*</span></label>
+                <input type="tel" id="phone" name="phone" placeholder="+91 98400 00000" autocomplete="tel" required>
+                <span class="field-error" id="phoneError">Please enter a valid phone number.</span>
+              </div>
+              <div class="field">
+                <label for="email">Email Address <span class="req">*</span></label>
+                <input type="email" id="email" name="email" placeholder="you@organization.com" autocomplete="email" required>
+                <span class="field-error" id="emailError">Please enter a valid email address.</span>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-block" id="submitBtn">
+                  <span class="spinner" aria-hidden="true"></span>
+                  <span class="btn-label">Get a Quick Quote</span>
+                </button>
+                <p class="form-note">Your enquiry details will be used to respond to your request.</p>
+              </div>
+
+              <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5. PRODUCTS & SERVICES ============ -->
+    <section class="section section--tinted" id="products" aria-labelledby="productsTitle">
+      <div class="container">
+        <div class="product-head reveal">
+          <span class="eyebrow">Our product range</span>
+          <h2 class="section-title" id="productsTitle">Complete Medical &amp; Surgical Solutions Under One Roof</h2>
+          <p class="section-lead">Explore our comprehensive collection of medical products designed to support healthcare professionals, medical institutions, and patient care requirements.</p>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card reveal">
+            <div class="product-media" role="img" aria-label="Stainless steel surgical instruments">
+              <div class="tiles">
+                <div class="tile"><svg class="ic" aria-hidden="true"><use href="#i-scissors"/></svg></div>
+                <div class="tile"><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg></div>
+                <div class="tile"><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg></div>
+                <div class="tile"><svg class="ic" aria-hidden="true"><use href="#i-award"/></svg></div>
+              </div>
+            </div>
+            <div class="product-body">
+              <h3 class="product-title">Precision Surgical Instruments</h3>
+              <p class="product-desc">Explore a comprehensive range of quality surgical instruments designed for precision, reliability, and professional medical applications.</p>
+              <ul class="product-list">
+                <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Surgical Forceps</li>
+                <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Scalpels</li>
+                <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Needle Holders</li>
+                <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Retractor Sets</li>
+                <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Stainless Steel Surgical Instruments</li>
+              </ul>
+            </div>
+            <div class="product-footer">
+              <a class="btn btn-primary" href="#enquiry">Explore Surgical Instruments</a>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <div class="product-media" role="img" aria-label="Patient monitoring and diagnostic devices">
+              <div class="tiles">
+                <div class="tile"><svg class="ic" aria-hidden="true"><use href="#i-activity"/></svg></div>
+                <div class="tile"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></div>
+                <div class="tile"><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg></div>
+                <div class="tile"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></div>
+              </div>
+            </div>
+            <div class="product-body">
+              <h3 class="product-title">Advanced Diagnostic Equipment</h3>
+              <p class="product-desc">Support everyday clinical assessments and patient monitoring with dependable diagnostic devices designed for healthcare environments.</p>
+              <ul class="product-list">
+                <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Blood Pressure Monitors</li>
+                <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Pulse Oximeters</li>
+                <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Digital Nebulizers</li>
+                <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Multi-Parameter Vital Sign Monitors</li>
+                <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Diagnostic Devices</li>
+              </ul>
+            </div>
+            <div class="product-footer">
+              <a class="btn btn-primary" href="#enquiry">Explore Diagnostic Equipment</a>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <div class="product-media" role="img" aria-label="Mobility aids and patient care equipment">
+              <div class="tiles">
+                <div class="tile"><svg class="ic" aria-hidden="true"><use href="#i-truck"/></svg></div>
+                <div class="tile"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></div>
+                <div class="tile"><svg class="ic" aria-hidden="true"><use href="#i-package"/></svg></div>
+                <div class="tile"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg></div>
+              </div>
+            </div>
+            <div class="product-body">
+              <h3 class="product-title">Patient Care &amp; Mobility Solutions</h3>
+              <p class="product-desc">Improve patient comfort, mobility, and everyday care with practical healthcare solutions for hospitals, clinics, and home caregivers.</p>
+              <ul class="product-list">
+                <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Manual Wheelchairs</li>
+                <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Adjustable Fowler Beds</li>
+                <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Oxygen Cylinders</li>
+                <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Patient Mobility Equipment</li>
+                <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Daily Patient Care Supplies</li>
+              </ul>
+            </div>
+            <div class="product-footer">
+              <a class="btn btn-primary" href="#enquiry">Explore Patient Care Products</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="extra-strip reveal">
+          <div class="extra-item">
+            <div class="extra-icon"><svg class="ic" aria-hidden="true"><use href="#i-package"/></svg></div>
+            <div>
+              <h3>Bulk Medical Supply</h3>
+              <p>Reliable supply solutions for hospitals and healthcare institutions.</p>
+            </div>
+          </div>
+          <div class="extra-item">
+            <div class="extra-icon"><svg class="ic" aria-hidden="true"><use href="#i-building"/></svg></div>
+            <div>
+              <h3>Institutional Procurement Support</h3>
+              <p>Helping healthcare organizations source their medical requirements.</p>
+            </div>
+          </div>
+          <div class="extra-item">
+            <div class="extra-icon"><svg class="ic" aria-hidden="true"><use href="#i-headset"/></svg></div>
+            <div>
+              <h3>Product Assistance</h3>
+              <p>Support in identifying suitable products for healthcare needs.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 6. WHY CHOOSE US ============ -->
+    <section class="section section--tinted" id="why-us" aria-labelledby="whyTitle" style="border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+      <div class="why-grid">
+        <div class="why-media reveal">
+          <!-- Replace the media-frame content with <img> of the showroom / procurement centre when available. -->
+          <div class="media-frame" role="img" aria-label="Vijay Surgicals showroom and medical supply procurement centre">
+            <div class="media-art">
+              <div class="media-tile"><svg class="ic" aria-hidden="true"><use href="#i-building"/></svg></div>
+              <div class="media-tile"><svg class="ic" aria-hidden="true"><use href="#i-package"/></svg></div>
+              <div class="media-tile"><svg class="ic" aria-hidden="true"><use href="#i-truck"/></svg></div>
+              <div class="media-tile"><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="why-content">
+          <div class="reveal">
+            <span class="eyebrow">Why Vijay Surgicals</span>
+            <h2 class="section-title" id="whyTitle" style="margin-top:12px">Healthcare Supply You Can Depend On</h2>
+            <p class="section-lead" style="margin-top:12px">We combine product variety, dependable service, and customer-focused support to make medical procurement simpler and more convenient.</p>
+          </div>
+
+          <div class="benefits">
+            <div class="benefit reveal">
+              <div class="benefit-icon"><svg class="ic" aria-hidden="true" style="width:18px;height:18px"><use href="#i-shield"/></svg></div>
+              <div>
+                <h3>Quality-Focused Products</h3>
+                <p>We prioritize reliable medical products suited to the requirements of healthcare professionals and institutions.</p>
+              </div>
+            </div>
+            <div class="benefit reveal">
+              <div class="benefit-icon"><svg class="ic" aria-hidden="true" style="width:18px;height:18px"><use href="#i-layers"/></svg></div>
+              <div>
+                <h3>Extensive Product Collection</h3>
+                <p>Access over 1,400 clinical SKUs across surgical instruments, diagnostic equipment, and patient care essentials.</p>
+              </div>
+            </div>
+            <div class="benefit reveal">
+              <div class="benefit-icon"><svg class="ic" aria-hidden="true" style="width:18px;height:18px"><use href="#i-award"/></svg></div>
+              <div>
+                <h3>Trusted Healthcare Partnerships</h3>
+                <p>Supporting more than 320 hospitals and clinics with their medical supply requirements.</p>
+              </div>
+            </div>
+            <div class="benefit reveal">
+              <div class="benefit-icon"><svg class="ic" aria-hidden="true" style="width:18px;height:18px"><use href="#i-clock"/></svg></div>
+              <div>
+                <h3>Efficient Dispatch</h3>
+                <p>Our 24-hour dispatch turnaround commitment supports efficient order processing.</p>
+              </div>
+            </div>
+            <div class="benefit reveal">
+              <div class="benefit-icon"><svg class="ic" aria-hidden="true" style="width:18px;height:18px"><use href="#i-users"/></svg></div>
+              <div>
+                <h3>B2B &amp; B2C Solutions</h3>
+                <p>Serving hospitals, clinics, healthcare professionals, and individual customers.</p>
+              </div>
+            </div>
+            <div class="benefit reveal">
+              <div class="benefit-icon"><svg class="ic" aria-hidden="true" style="width:18px;height:18px"><use href="#i-pin"/></svg></div>
+              <div>
+                <h3>Strategic Logistics Network</h3>
+                <p>With logistics hubs in Chennai and Bangalore, we support medical supply requirements across South India.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal">
+            <a class="btn btn-primary" href="#enquiry">Partner With Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 7. REVIEWS ============ -->
+    <section class="section section--soft" id="reviews" aria-labelledby="reviewsTitle">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Customer feedback</span>
+          <h2 class="section-title" id="reviewsTitle">Building Trust Through Better Healthcare Support</h2>
+          <p class="section-lead">Customer satisfaction and long-term relationships are at the heart of everything we do.</p>
+        </div>
+      </div>
+
+      <div class="reviews-grid">
+        <article class="review-card reveal">
+          <div class="review-quote" aria-hidden="true">&ldquo;</div>
+          <p class="review-text">We appreciate having access to a wide range of surgical and medical supplies. The product variety makes sourcing healthcare essentials more convenient for our institution.</p>
+          <div class="review-author">Hospital Procurement Team</div>
+        </article>
+        <article class="review-card reveal">
+          <div class="review-quote" aria-hidden="true">&ldquo;</div>
+          <p class="review-text">Finding essential diagnostic equipment and medical products has become easier. Their product range is useful for our day-to-day clinic requirements.</p>
+          <div class="review-author">Clinic Professional</div>
+        </article>
+        <article class="review-card reveal">
+          <div class="review-quote" aria-hidden="true">&ldquo;</div>
+          <p class="review-text">The product selection is convenient, and the team support helps us understand the available options for our healthcare needs.</p>
+          <div class="review-author">Individual Customer</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ 8. FAQ ============ -->
+    <section class="section" id="faq" aria-labelledby="faqTitle">
+      <div class="faq-wrap">
+        <div class="section-head reveal" style="margin-bottom:0">
+          <span class="eyebrow">Need more information?</span>
+          <h2 class="section-title" id="faqTitle">Frequently Asked Questions</h2>
+          <p class="section-lead">Find answers to common questions about our products, services, and ordering process.</p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item reveal">
+            <button class="faq-q" aria-expanded="true" aria-controls="faq1">
+              <span>Q1. What types of medical products does Vijay Surgicals offer?</span>
+              <svg class="ic chev" aria-hidden="true"><use href="#i-chevron"/></svg>
+            </button>
+            <div class="faq-a" id="faq1"><div class="faq-a-inner">
+              <p>We offer surgical instruments, diagnostic equipment, patient care products, mobility aids, hospital furniture, and essential medical supplies.</p>
+            </div></div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button class="faq-q" aria-expanded="false" aria-controls="faq2">
+              <span>Q2. Do you supply products to hospitals and clinics?</span>
+              <svg class="ic chev" aria-hidden="true"><use href="#i-chevron"/></svg>
+            </button>
+            <div class="faq-a" id="faq2"><div class="faq-a-inner">
+              <p>Yes. We supply hospitals, clinics, medical institutions, and healthcare professionals, and we already support more than 320 of them across South India.</p>
+            </div></div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button class="faq-q" aria-expanded="false" aria-controls="faq3">
+              <span>Q3. Can individual customers purchase medical products?</span>
+              <svg class="ic chev" aria-hidden="true"><use href="#i-chevron"/></svg>
+            </button>
+            <div class="faq-a" id="faq3"><div class="faq-a-inner">
+              <p>Yes. Alongside our institutional (B2B) supply, we serve individual (B2C) customers. Send us an enquiry and we will help you find the right product.</p>
+            </div></div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button class="faq-q" aria-expanded="false" aria-controls="faq4">
+              <span>Q4. Do you accept bulk orders?</span>
+              <svg class="ic chev" aria-hidden="true"><use href="#i-chevron"/></svg>
+            </button>
+            <div class="faq-a" id="faq4"><div class="faq-a-inner">
+              <p>Yes. Bulk medical supply for hospitals and healthcare institutions is one of our core services. Share your quantities in the enquiry form and our team will respond.</p>
+            </div></div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button class="faq-q" aria-expanded="false" aria-controls="faq5">
+              <span>Q5. How quickly are orders dispatched?</span>
+              <svg class="ic chev" aria-hidden="true"><use href="#i-chevron"/></svg>
+            </button>
+            <div class="faq-a" id="faq5"><div class="faq-a-inner">
+              <p>We commit to a 24-hour dispatch turnaround, supported by our logistics hubs in Chennai and Bangalore.</p>
+            </div></div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button class="faq-q" aria-expanded="false" aria-controls="faq6">
+              <span>Q6. Where does Vijay Surgicals operate?</span>
+              <svg class="ic chev" aria-hidden="true"><use href="#i-chevron"/></svg>
+            </button>
+            <div class="faq-a" id="faq6"><div class="faq-a-inner">
+              <p>We serve customers across South India, with strategic logistics hubs in Chennai and Bangalore.</p>
+            </div></div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button class="faq-q" aria-expanded="false" aria-controls="faq7">
+              <span>Q7. How can I request a product quotation?</span>
+              <svg class="ic chev" aria-hidden="true"><use href="#i-chevron"/></svg>
+            </button>
+            <div class="faq-a" id="faq7"><div class="faq-a-inner">
+              <p>Use the "Request a Quick Quote" form on this page. Enter your name, phone number, and email, and our team will get in touch with you.</p>
+            </div></div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button class="faq-q" aria-expanded="false" aria-controls="faq8">
+              <span>Q8. How can I find the right medical equipment?</span>
+              <svg class="ic chev" aria-hidden="true"><use href="#i-chevron"/></svg>
+            </button>
+            <div class="faq-a" id="faq8"><div class="faq-a-inner">
+              <p>Browse our product categories above, or send us your requirements through the enquiry form. Our team will help you identify suitable products for your needs.</p>
+            </div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ 9. FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand">
+          <span class="brand-mark"><svg class="ic" aria-hidden="true"><use href="#i-scissors"/></svg></span>
+          <span class="brand-text">VIJAY SURGICALS</span>
+        </a>
+        <p>Delivering reliable surgical instruments, medical equipment, and patient care products to hospitals, clinics, and individuals across South India.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#why-us">Why Us</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#enquiry">Request a Quote</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Product Categories</h4>
+        <ul>
+          <li><a href="#products">Surgical Instruments</a></li>
+          <li><a href="#products">Diagnostic Equipment</a></li>
+          <li><a href="#products">Patient Care &amp; Mobility</a></li>
+          <li><a href="#products">Hospital Essentials</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Our Presence</h4>
+        <ul>
+          <li>South India</li>
+          <li>Logistics Hub: Chennai</li>
+          <li>Logistics Hub: Bangalore</li>
+          <li>B2B &amp; B2C Supply</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year">2026</span> VIJAY SURGICALS. All rights reserved.</span>
+      <span>Quality surgical &amp; medical equipment supplier</span>
+    </div>
+  </footer>
+
+  <script>
+    /* ========== CONFIGURATION ========== */
+    const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyrZO-xNjIIYokrdBM-uerMt6329wDeyxQmNkSHZEJKzwl5hAggcKmyqOiRCIPVweU3/exec";
+
+    /* ========== HEADER: shadow on scroll + mobile menu ========== */
+    const header = document.getElementById('siteHeader');
+    const navToggle = document.getElementById('navToggle');
+    const navIcon = document.getElementById('navIcon');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    function onScroll() {
+      header.classList.toggle('is-scrolled', window.scrollY > 8);
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    function setMenu(open) {
+      mobileMenu.classList.toggle('is-open', open);
+      navToggle.setAttribute('aria-expanded', String(open));
+      navToggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      navIcon.querySelector('use').setAttribute('href', open ? '#i-close' : '#i-menu');
+    }
+    navToggle.addEventListener('click', () => setMenu(!mobileMenu.classList.contains('is-open')));
+    mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+
+    /* ========== FAQ ACCORDION ========== */
+    document.querySelectorAll('.faq-q').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.closest('.faq-item');
+        const isOpen = item.classList.contains('is-open');
+        item.classList.toggle('is-open', !isOpen);
+        btn.setAttribute('aria-expanded', String(!isOpen));
+      });
+    });
+
+    /* ========== REVEAL ON SCROLL ========== */
+    const revealEls = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+      revealEls.forEach(el => io.observe(el));
+    } else {
+      revealEls.forEach(el => el.classList.add('is-visible'));
+    }
+
+    /* ========== FORM VALIDATION ========== */
+    const form = document.getElementById('enquiryForm');
+    const submitBtn = document.getElementById('submitBtn');
+    const btnLabel = submitBtn.querySelector('.btn-label');
+    const statusBox = document.getElementById('formStatus');
+
+    const fields = {
+      name:  { el: document.getElementById('name'),  err: document.getElementById('nameError'),  validate: v => v.trim().length >= 2 },
+      phone: { el: document.getElementById('phone'), err: document.getElementById('phoneError'), validate: v => /^[+]?[0-9\s-]{7,15}$/.test(v.trim()) },
+      email: { el: document.getElementById('email'), err: document.getElementById('emailError'), validate: v => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()) }
+    };
+
+    function setFieldState(key, valid) {
+      const f = fields[key];
+      f.el.classList.toggle('is-invalid', !valid);
+      f.err.classList.toggle('show', !valid);
+      f.el.setAttribute('aria-invalid', String(!valid));
+    }
+
+    Object.keys(fields).forEach(key => {
+      fields[key].el.addEventListener('blur', () => setFieldState(key, fields[key].validate(fields[key].el.value)));
+      fields[key].el.addEventListener('input', () => {
+        if (fields[key].el.classList.contains('is-invalid')) setFieldState(key, fields[key].validate(fields[key].el.value));
+      });
+    });
+
+    function showStatus(type, message) {
+      statusBox.className = 'form-status show ' + type;
+      statusBox.textContent = message;
+    }
+
+    function setLoading(isLoading) {
+      submitBtn.disabled = isLoading;
+      submitBtn.classList.toggle('is-loading', isLoading);
+      btnLabel.textContent = isLoading ? 'Sending...' : 'Get a Quick Quote';
+    }
+
+    function showSuccess() {
+      setLoading(false);
+      form.reset();
+      Object.keys(fields).forEach(key => setFieldState(key, true));
+      showStatus('success', 'Thank you! Your enquiry has been submitted. Our team will get in touch with you shortly.');
+    }
+
+    function showError() {
+      setLoading(false);
+      showStatus('error', 'Sorry, we could not send your enquiry right now. Please check your connection and try again.');
+    }
+
+    /* ========== FORM SUBMISSION (Google Sheets via Apps Script) ========== */
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      statusBox.className = 'form-status';
+      statusBox.textContent = '';
+
+      let firstInvalid = null;
+      let allValid = true;
+      Object.keys(fields).forEach(key => {
+        const valid = fields[key].validate(fields[key].el.value);
+        setFieldState(key, valid);
+        if (!valid) {
+          allValid = false;
+          if (!firstInvalid) firstInvalid = fields[key].el;
+        }
+      });
+
+      if (!allValid) {
+        firstInvalid.focus();
+        return;
+      }
+
+      const params = new URLSearchParams({
+        name: fields.name.el.value.trim(),
+        email: fields.email.el.value.trim(),
+        phone: fields.phone.el.value.trim()
+      });
+      const url = SCRIPT_URL + "?" + params.toString();
+
+      setLoading(true);
+
+      fetch(url, { method: "GET", mode: "no-cors" })
+        .then(() => showSuccess())
+        .catch(() => showError());
+    });
+
+    /* ========== FOOTER YEAR ========== */
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
